@@ -1,10 +1,16 @@
 # starlink-client
 
-Go client for the Starlink dish gRPC API, generated from community `starlink.proto` definitions. Pure Go, no FFI.
+[![ci](https://github.com/uloydev/starlink-client/actions/workflows/ci.yml/badge.svg)](https://github.com/uloydev/starlink-client/actions/workflows/ci.yml)
+
+Go client for the Starlink dish gRPC API, generated from community `starlink.proto` definitions. Pure Go — no FFI, no external runtime.
 
 ## Status
 
-Pre-M1. Roadmap: `GetStatus` client with reconnect + timeout handling, demo against [starlink-simulator](https://github.com/uloydev/starlink-simulator).
+Early development. Roadmap:
+
+- `GetStatus` client with reconnect + timeout handling
+- Telemetry decoding into plain Go types
+- Demo against [starlink-simulator](https://github.com/uloydev/starlink-simulator)
 
 ## Requirements
 
